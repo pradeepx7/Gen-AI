@@ -1,0 +1,3 @@
+what is lemmatization?
+
+    It is the nlp technique and reduce the words based on the 
